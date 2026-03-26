@@ -1,0 +1,15 @@
+IF YOU CAN DREAM A WORLD, C# CAN BUILD IT.
+AS THE PRIMARY LANGUAGE FOR UNITY, IT EMPOWERS CREATORS TO BRING 3D UNIVERSES TO LIFE.
+CODING IN C# ISN'T JUST WORK; IT’S PURE DIGITAL CRAFTSMANSHIP.
+PD24
+-----
+Символів у рядку: 42
+Символів у рядку: 86
+Символів у рядку: 62
+Символів у рядку: 4
+-----
+Слів у рядку: 10
+Слів у рядку: 15
+Слів у рядку: 10
+Слів у рядку: 1
+-----
